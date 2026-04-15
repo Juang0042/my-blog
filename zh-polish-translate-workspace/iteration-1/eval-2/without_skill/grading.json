@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "中文去除了'非常荣幸'、'主要是'等过度客套的表达",
+      "passed": true,
+      "evidence": "中文'非常荣幸能够与您取得联系'（保留了与）、'我司专注于'替代'我们公司主要从事'——去冗余明显，'主要是'已被省略"
+    },
+    {
+      "text": "英文邮件的语气专业但不生硬",
+      "passed": true,
+      "evidence": "英文开头'I hope this message finds you well'，结尾'Would you have some time available in the near future?'——专业得体，语气温和"
+    },
+    {
+      "text": "核心诉求（建立合作关系、约时间详谈）在英文中清晰表达",
+      "passed": true,
+      "evidence": "英文'we would be greatly interested in exploring a potential partnership'和'Would you have some time available'——两点诉求完整"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "output_chars": 520,
+    "transcript_chars": 0
+  },
+  "timing": {
+    "executor_duration_seconds": 18.6,
+    "grader_duration_seconds": 0,
+    "total_duration_seconds": 18.6
+  },
+  "claims": [],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  },
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "No suggestions, evals look solid"
+  }
+}

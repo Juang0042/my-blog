@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "中文润色后去除了'很重要'这类过度强调的词",
+      "passed": true,
+      "evidence": "原文'很重要的话题'→润色后'重要的话题'，去除了过度强调的'很'字"
+    },
+    {
+      "text": "英文使用了自然的博客/社交媒体语气",
+      "passed": true,
+      "evidence": "英文使用'Xiaohongshu (Little Red Book)'帮助英文读者理解背景，语气自然如日常博客写作"
+    },
+    {
+      "text": "三个要点（定位、内容、坚持）的逻辑在英文中清晰呈现",
+      "passed": true,
+      "evidence": "英文三点结构清晰：First(clarify positioning) → Second(content is king) → Third(persistence is key)"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "output_chars": 480,
+    "transcript_chars": 0
+  },
+  "timing": {
+    "executor_duration_seconds": 35.7,
+    "grader_duration_seconds": 0,
+    "total_duration_seconds": 35.7
+  },
+  "claims": [],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  },
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "No suggestions, evals look solid"
+  }
+}

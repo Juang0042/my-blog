@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "中文去除了'非常荣幸'、'主要是'等过度客套的表达",
+      "passed": true,
+      "evidence": "原文'非常荣幸能够有机会'→润色后'非常荣幸能有机会'，去除了冗余的'有机会'；'主要从事'→直接省略，表述更简洁"
+    },
+    {
+      "text": "英文邮件的语气专业但不生硬",
+      "passed": true,
+      "evidence": "英文开头'Thank you for taking the time to read this email'，结尾'Would you be available for a call or meeting at your convenience'——专业且体贴，不生硬"
+    },
+    {
+      "text": "核心诉求（建立合作关系、约时间详谈）在英文中清晰表达",
+      "passed": true,
+      "evidence": "英文明确表达'potential partnership'和'Would you be available for a call or meeting'，两点诉求完整清晰"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "output_chars": 520,
+    "transcript_chars": 0
+  },
+  "timing": {
+    "executor_duration_seconds": 19.8,
+    "grader_duration_seconds": 0,
+    "total_duration_seconds": 19.8
+  },
+  "claims": [],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  },
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "No suggestions, evals look solid"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "skill_name": "zh-polish-translate",
+    "skill_path": "/Users/lansg/Project/HitchHiker_Juang/Examples/example-01/blog/.claude/skills/zh-polish-translate",
+    "executor_model": "claude-sonnet-4-20250514",
+    "analyzer_model": "claude-sonnet-4-20250514",
+    "timestamp": "2026-04-14T04:12:15Z",
+    "evals_run": ["AI时代个人应对策略", "小红书个人品牌博客", "商务合作邮件"],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": 0,
+      "eval_name": "AI时代个人应对策略",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 30.9,
+        "tokens": 12480,
+        "tool_calls": 5,
+        "errors": 0
+      },
+      "expectations": [
+        {"text": "输出的中文没有'可以说'等填充词", "passed": true, "evidence": "已删除"},
+        {"text": "输出的英文没有中式英语痕迹", "passed": true, "evidence": "地道表达"},
+        {"text": "核心信息完整保留", "passed": true, "evidence": "三点完整"}
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "eval_name": "AI时代个人应对策略",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.67,
+        "passed": 2,
+        "failed": 1,
+        "total": 3,
+        "time_seconds": 21.7,
+        "tokens": 11132,
+        "tool_calls": 2,
+        "errors": 0
+      },
+      "expectations": [
+        {"text": "输出的中文没有'可以说'等填充词", "passed": false, "evidence": "仍保留"},
+        {"text": "输出的英文没有中式英语痕迹", "passed": true, "evidence": "地道"},
+        {"text": "核心信息完整保留", "passed": true, "evidence": "三点完整"}
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "eval_name": "小红书个人品牌博客",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 35.7,
+        "tokens": 12383,
+        "tool_calls": 4,
+        "errors": 0
+      },
+      "expectations": [
+        {"text": "中文去除'很重要'过度强调", "passed": true, "evidence": "改为'重要'"},
+        {"text": "英文博客语气自然", "passed": true, "evidence": "自然流畅"},
+        {"text": "三要点逻辑清晰", "passed": true, "evidence": "三点完整"}
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "eval_name": "小红书个人品牌博客",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.67,
+        "passed": 2,
+        "failed": 1,
+        "total": 3,
+        "time_seconds": 37.6,
+        "tokens": 13597,
+        "tool_calls": 2,
+        "errors": 0
+      },
+      "expectations": [
+        {"text": "中文去除'很重要'过度强调", "passed": false, "evidence": "改写但非去除"},
+        {"text": "英文博客语气自然", "passed": true, "evidence": "自然"},
+        {"text": "三要点逻辑清晰", "passed": true, "evidence": "三点完整"}
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "商务合作邮件",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 19.8,
+        "tokens": 11195,
+        "tool_calls": 3,
+        "errors": 0
+      },
+      "expectations": [
+        {"text": "中文去冗余客套话", "passed": true, "evidence": "已精简"},
+        {"text": "英文专业但不生硬", "passed": true, "evidence": "语气得体"},
+        {"text": "核心诉求清晰", "passed": true, "evidence": "两点诉求完整"}
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "商务合作邮件",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 18.6,
+        "tokens": 10940,
+        "tool_calls": 2,
+        "errors": 0
+      },
+      "expectations": [
+        {"text": "中文去冗余客套话", "passed": true, "evidence": "已精简"},
+        {"text": "英文专业但不生硬", "passed": true, "evidence": "语气得体"},
+        {"text": "核心诉求清晰", "passed": true, "evidence": "两点诉求完整"}
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {"mean": 1.0, "stddev": 0.0, "min": 1.0, "max": 1.0},
+      "time_seconds": {"mean": 28.8, "stddev": 6.6, "min": 19.8, "max": 35.7},
+      "tokens": {"mean": 12019, "stddev": 638, "min": 11195, "max": 12480}
+    },
+    "without_skill": {
+      "pass_rate": {"mean": 0.78, "stddev": 0.16, "min": 0.67, "max": 1.0},
+      "time_seconds": {"mean": 26.0, "stddev": 8.2, "min": 18.6, "max": 37.6},
+      "tokens": {"mean": 11890, "stddev": 1070, "min": 10940, "max": 13597}
+    },
+    "delta": {
+      "pass_rate": "+0.22",
+      "time_seconds": "+2.8",
+      "tokens": "+129"
+    }
+  },
+  "notes": [
+    "with_skill在eval-0和eval-1中pass_rate高于without_skill，说明skill在中文去冗余方面有明确优势",
+    "eval-2商务邮件场景两者均达到1.0 pass_rate，说明基础翻译能力两者相当，skill带来的边际优势在于输出格式规范",
+    "with_skill平均耗时略高（+2.8s），token开销仅+129（可忽略），说明skill几乎没有额外成本"
+  ]
+}

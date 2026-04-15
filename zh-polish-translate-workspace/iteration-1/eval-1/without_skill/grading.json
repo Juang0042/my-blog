@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "text": "中文润色后去除了'很重要'这类过度强调的词",
+      "passed": false,
+      "evidence": "润色后中文：'今天，我想和大家聊一个许多人都关心的话题'——原文'很重要'已被改写，但改写方向是添加'许多人都在关心'而非直接删除，不符合'去除过度强调'原则"
+    },
+    {
+      "text": "英文使用了自然的博客/社交媒体语气",
+      "passed": true,
+      "evidence": "英文使用'planting seeds'、'competitive advantage'等比喻，'Xiaohongshu (Little Red Book)'加注，语气自然亲切"
+    },
+    {
+      "text": "三个要点（定位、内容、坚持）的逻辑在英文中清晰呈现",
+      "passed": true,
+      "evidence": "英文以Step 1/2/3结构呈现三点，清晰有序"
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 1,
+    "total": 3,
+    "pass_rate": 0.67
+  },
+  "execution_metrics": {
+    "output_chars": 850,
+    "transcript_chars": 0
+  },
+  "timing": {
+    "executor_duration_seconds": 37.6,
+    "grader_duration_seconds": 0,
+    "total_duration_seconds": 37.6
+  },
+  "claims": [],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "中文润色后去除了'很重要'这类过度强调的词",
+        "reason": "without_skill版本改写方向与skill版本不同——添加内容而非精简，未直接体现'去除'过度词"
+      }
+    ],
+    "overall": "without_skill版本走了'扩充'路线而非'精简'路线，与skill润色风格不同"
+  }
+}

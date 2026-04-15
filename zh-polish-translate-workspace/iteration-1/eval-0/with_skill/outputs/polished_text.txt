@@ -1,0 +1,11 @@
+---
+## 润色后中文
+
+在这个AI飞速发展的时代，新技术层出不穷。从ChatGPT到Sora，从自动驾驶到智能家居，AI已深刻改变了我们的生活方式和工作方式。AI革命正以前所未有的速度推进，不仅重塑科技行业，也深刻影响着教育、医疗、金融等传统行业。面对这场变革，普通人该如何应对？首先要保持学习心态，积极拥抱新技术；其次要善用AI工具提升工作效率；最后，要思考如何在AI时代保持核心竞争力，避免被技术取代。
+
+---
+## English Translation
+
+In this era of rapid AI development, new technologies are constantly emerging. From ChatGPT to Sora, from autonomous driving to smart homes, AI has profoundly transformed how we live and work. The AI revolution is advancing at an unprecedented pace, reshaping not only the tech industry but also profoundly impacting education, healthcare, finance, and other traditional sectors. Faced with such transformation, how should ordinary people respond? First, maintain a learning mindset and actively embrace new technologies. Second, learn to leverage AI tools to boost your work efficiency. Finally, consider how to sustain your core competitiveness in the AI era and avoid being replaced by technology.
+
+---

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人网站 | Name</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Name 的个人网站 - 设计师 / 开发者 / 创作者">
+  <meta name="author" content="Name">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="个人网站 | Name">
+  <meta property="og:description" content="设计师 / 开发者 / 创作者的个人主页">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- Skip Link（无障碍） -->
+  <a href="#hero" class="skip-link">跳到主要内容</a>
+
+  <!-- 导航 -->
+  <header class="header">
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#hero" class="nav__logo">Name</a>
+
+      <!-- PC 端导航 -->
+      <ul class="nav__list nav__list--desktop">
+        <li><a href="#about" class="nav-link">关于</a></li>
+        <li><a href="#experience" class="nav-link">经历</a></li>
+        <li><a href="#portfolio" class="nav-link">作品</a></li>
+        <li><a href="#interests" class="nav-link">兴趣</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+      </ul>
+
+      <!-- 移动端汉堡菜单按钮 -->
+      <button class="nav__toggle" id="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- 移动端导航抽屉 -->
+      <ul class="nav__list nav__list--mobile" id="nav-mobile">
+        <li><a href="#about" class="nav-link">关于</a></li>
+        <li><a href="#experience" class="nav-link">经历</a></li>
+        <li><a href="#portfolio" class="nav-link">作品</a></li>
+        <li><a href="#interests" class="nav-link">兴趣</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 滚动指示器 -->
+  <div class="scroll-indicator" id="scroll-indicator" role="navigation" aria-label="页面位置"></div>
+
+  <main class="main">
+    <!-- Hero -->
+    <section id="hero" class="section section--hero">
+      <div class="hero__content">
+        <h1 class="hero__title reveal-item">Name</h1>
+        <p class="hero__subtitle reveal-item">设计师 / 开发者 / 创作者</p>
+        <p class="hero__tagline reveal-item">简约而不简单</p>
+      </div>
+      <div class="scroll-hint reveal-item">
+        <span>向下滚动</span>
+        <svg class="scroll-hint__arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--about">
+      <div class="section__inner">
+        <h2 class="section__title reveal-item">关于我</h2>
+        <div class="about__content">
+          <div class="about__image reveal-item">
+            <img src="assets/portrait.jpg" alt="个人照片" loading="lazy" width="200" height="200">
+          </div>
+          <div class="about__text">
+            <p class="reveal-item">你好！我是一名热爱设计与代码的创作者。我相信好的设计是看不见的——它存在于每一个流畅的交互、每一行优雅的代码、以及每一个贴心的细节里。</p>
+            <p class="reveal-item">擅长将复杂的需求转化为简洁优雅的解决方案，追求技术与人文的交汇点。</p>
+            <p class="reveal-item">技能标签：UI/UX 设计 / 前端开发 / 品牌设计 / 写作</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section--experience">
+      <div class="section__inner">
+        <h2 class="section__title reveal-item">工作经历</h2>
+        <div class="timeline">
+          <div class="timeline__item reveal-item">
+            <span class="timeline__date">2022 - 至今</span>
+            <h3 class="timeline__title">高级设计师 / 某科技公司</h3>
+            <p class="timeline__desc">负责产品设计与品牌视觉，带领设计团队完成多个重要项目的设计落地。</p>
+          </div>
+          <div class="timeline__item reveal-item">
+            <span class="timeline__date">2019 - 2022</span>
+            <h3 class="timeline__title">UI/UX 设计师 / 某互联网公司</h3>
+            <p class="timeline__desc">专注于移动端产品设计，参与设计系统的建设与推广。</p>
+          </div>
+          <div class="timeline__item reveal-item">
+            <span class="timeline__date">2017 - 2019</span>
+            <h3 class="timeline__title">设计实习生 / 某创意工作室</h3>
+            <p class="timeline__desc">参与品牌设计与创意项目，积累了丰富的实战经验。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section section--portfolio">
+      <div class="section__inner">
+        <h2 class="section__title reveal-item">作品集</h2>
+        <div class="portfolio__grid">
+          <article class="card reveal-item">
+            <div class="card__image">
+              <img src="assets/project1.jpg" alt="项目封面" loading="lazy" width="400" height="180">
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">品牌重塑设计</h3>
+              <p class="card__desc">为某科技创业公司完成从零到一的品牌视觉系统设计</p>
+              <div class="card__tags">
+                <span class="tag">品牌设计</span>
+                <span class="tag">VI系统</span>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal-item">
+            <div class="card__image">
+              <img src="assets/project2.jpg" alt="项目封面" loading="lazy" width="400" height="180">
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">移动应用设计</h3>
+              <p class="card__desc">一款专注于冥想与心理健康的应用界面设计</p>
+              <div class="card__tags">
+                <span class="tag">UI设计</span>
+                <span class="tag">移动端</span>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal-item">
+            <div class="card__image">
+              <img src="assets/project3.jpg" alt="项目封面" loading="lazy" width="400" height="180">
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">企业官网设计</h3>
+              <p class="card__desc">高端定制家具品牌官网的整站设计与前端实现</p>
+              <div class="card__tags">
+                <span class="tag">网页设计</span>
+                <span class="tag">前端开发</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests -->
+    <section id="interests" class="section section--interests">
+      <div class="section__inner">
+        <h2 class="section__title reveal-item">兴趣爱好</h2>
+        <div class="interests__grid">
+          <div class="interest-item reveal-item">
+            <span class="interest-item__icon" aria-hidden="true">🎨</span>
+            <span class="interest-item__label">绘画</span>
+          </div>
+          <div class="interest-item reveal-item">
+            <span class="interest-item__icon" aria-hidden="true">📚</span>
+            <span class="interest-item__label">阅读</span>
+          </div>
+          <div class="interest-item reveal-item">
+            <span class="interest-item__icon" aria-hidden="true">🎵</span>
+            <span class="interest-item__label">音乐</span>
+          </div>
+          <div class="interest-item reveal-item">
+            <span class="interest-item__icon" aria-hidden="true">☕</span>
+            <span class="interest-item__label">咖啡</span>
+          </div>
+          <div class="interest-item reveal-item">
+            <span class="interest-item__icon" aria-hidden="true">✈️</span>
+            <span class="interest-item__label">旅行</span>
+          </div>
+          <div class="interest-item reveal-item">
+            <span class="interest-item__icon" aria-hidden="true">📷</span>
+            <span class="interest-item__label">摄影</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--contact">
+      <div class="section__inner">
+        <h2 class="section__title reveal-item">联系我</h2>
+        <p class="contact__intro reveal-item">让我们一起创造美好</p>
+        <div class="contact__links reveal-item">
+          <a href="mailto:hello@example.com" class="contact-link">Email</a>
+          <a href="https://github.com" class="contact-link" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com" class="contact-link" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Name. All rights reserved.</p>
+  </footer>
+
+  <!-- JS fallback: if JS fails, ensure content is visible -->
+  <noscript>
+    <style>
+      .reveal-item { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>

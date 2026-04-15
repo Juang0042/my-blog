@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "text": "输出的中文没有'可以说'等填充词",
+      "passed": false,
+      "evidence": "润色后中文仍包含'可以说'：'可以说，一场AI革命正以前所未有的速度席卷而来'——该填充词未被删除"
+    },
+    {
+      "text": "输出的英文没有中式英语痕迹",
+      "passed": true,
+      "evidence": "英文整体地道，'It is no exaggeration to say'、'sustain your core competitive edge'等表达自然"
+    },
+    {
+      "text": "核心信息（AI影响、应对策略三点）完整保留在英文中",
+      "passed": true,
+      "evidence": "英文三点策略完整：maintain a learning mindset, leverage AI tools, sustain core competitive edge"
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 1,
+    "total": 3,
+    "pass_rate": 0.67
+  },
+  "execution_metrics": {
+    "output_chars": 760,
+    "transcript_chars": 0
+  },
+  "timing": {
+    "executor_duration_seconds": 21.7,
+    "grader_duration_seconds": 0,
+    "total_duration_seconds": 21.7
+  },
+  "claims": [],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "输出的中文没有'可以说'等填充词",
+        "reason": "without_skill版本保留了'可以说'这一冗余填充词，而with_skill版本成功删除了它，说明skill对中文润色有实质贡献"
+      }
+    ],
+    "overall": "中文去冗余能力是skill带来的主要改进点"
+  }
+}

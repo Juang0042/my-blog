@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "输出的中文没有'可以说'等填充词",
+      "passed": true,
+      "evidence": "润色后中文为：'在这个AI飞速发展的时代，新技术层出不穷。'——原文的'可以说'已被完全删除"
+    },
+    {
+      "text": "输出的英文没有中式英语痕迹",
+      "passed": true,
+      "evidence": "英文使用了'leverage AI tools'、'sustain core competitiveness'、'boost your work efficiency'等地道表达，无Chinglish痕迹"
+    },
+    {
+      "text": "核心信息（AI影响、应对策略三点）完整保留在英文中",
+      "passed": true,
+      "evidence": "英文包含：1) maintain a learning mindset, 2) leverage AI tools to boost efficiency, 3) sustain core competitiveness — 三点完整"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "output_chars": 680,
+    "transcript_chars": 0
+  },
+  "timing": {
+    "executor_duration_seconds": 30.9,
+    "grader_duration_seconds": 0,
+    "total_duration_seconds": 30.9
+  },
+  "claims": [],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  },
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "No suggestions, evals look solid"
+  }
+}
